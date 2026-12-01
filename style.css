@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    margin: 0;
+}
+
+header {
+    background-color: darkblue;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+h2, h3 {
+    color: darkblue;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    border: 1px solid darkblue;
+    padding: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+.cartoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cartao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    background-color: lightblue;
+    border: 1px solid darkblue;
+    border-radius: 8px;
+}
+
+.cartao h3, .cartao p {
+    margin: 0;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 767px) {
+    .cartoes {
+        grid-template-columns: 1fr;
+    }
+}

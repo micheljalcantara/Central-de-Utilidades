@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Utilidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Central de Utilidades</h1>
+        <p>Ferramentas simples para realizar cálculos do cotidiano.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Apresentação</h2>
+            <p>Este projeto reúne quatro ferramentas: descontos, parcelas, investimentos e divisão de despesas.</p>
+            <p>Nestas primeiras etapas, os dados são informados por caixas de diálogo do navegador.</p>
+            <button onclick="iniciar()">Abrir menu de ferramentas</button>
+        </section>
+
+        <section>
+            <h2>Esboço das quatro ferramentas</h2>
+            <p>Os cartões mostram como as entradas e os resultados poderão ser organizados nas próximas etapas.</p>
+
+            <div class="cartoes">
+                <div class="cartao">
+                    <h3>Calculadora de Descontos</h3>
+                    <p><strong>Entradas:</strong> preço original e percentual de desconto.</p>
+                    <p><strong>Resultados:</strong> preço original, desconto, economia e preço final.</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>Calculadora de Parcelas</h3>
+                    <p><strong>Entradas:</strong> valor da compra e número de parcelas.</p>
+                    <p><strong>Resultados:</strong> valor total e valor de cada parcela, sem juros.</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>Simulador de Investimentos</h3>
+                    <p><strong>Entradas:</strong> valor inicial, aporte mensal, taxa mensal e período.</p>
+                    <p><strong>Resultados:</strong> saldo final, valor investido e rendimento.</p>
+                </div>
+
+                <div class="cartao">
+                    <h3>Divisor de Despesas</h3>
+                    <p><strong>Entradas:</strong> despesas e quantidade de pessoas.</p>
+                    <p><strong>Resultados:</strong> total das despesas e valor por pessoa.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Central de Utilidades - Programação Web I - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
