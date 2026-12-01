@@ -1,2 +1,18 @@
 # Central-de-Utilidades
 Projeto Integrador - Programação Web I
+ojeto Integrador desenvolvido na disciplina de Programação Web I, do curso Técnico em Informática para Internet do IF Sudeste MG.
+
+Funcionalidades
+
+O projeto apresenta quatro ferramentas:
+
+Calculadora de Descontos
+
+Calculadora de Parcelas
+
+Simulador de Investimentos
+
+Divisor de Despesas
+
+Implementação das quatro ferramentas utilizando variáveis, operadores, estruturas condicionais, estruturas de repetição e funções.
+<img width="1896" height="903" alt="image" src="https://github.com/user-attachments/assets/db11d218-5db9-4eb8-84e1-3e90e60a0306" />
