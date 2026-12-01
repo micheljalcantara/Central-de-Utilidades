@@ -1,5 +1,5 @@
 // Projeto Integrador - Central de Utilidades
-// Etapa 1: fundamentos de JavaScript
+// Etapa 2: arrays, objetos e funções
 
 // Verifica se o texto tem algum caractere além de espaços.
 function textoPreenchido(texto) {
@@ -148,13 +148,33 @@ function executarInvestimento() {
           "Rendimento obtido: R$ " + rendimento);
 }
 
-// Divisor de despesas - Etapa 1 (valores acumulados)
+// Divisor de despesas - Etapa 2 (arrays, objetos e funções)
 function calcularValorPorPessoa(total, pessoas) {
     return total / pessoas;
 }
 
-function executarDivisor() {
+function somarDespesas(despesas) {
     let total = 0;
+
+    for (let i = 0; i < despesas.length; i++) {
+        total = total + despesas[i].valor;
+    }
+
+    return total;
+}
+
+function listarDespesas(despesas) {
+    let lista = "";
+
+    despesas.forEach(function(despesa) {
+        lista = lista + despesa.descricao + ": R$ " + despesa.valor + "\n";
+    });
+
+    return lista;
+}
+
+function executarDivisor() {
+    const despesas = [];
     let valor;
 
     do {
@@ -167,13 +187,26 @@ function executarDivisor() {
         if (!textoPreenchido(textoValor) || !numeroValido(valor) || !(valor >= 0)) {
             alert("Informe um valor válido, igual ou maior que zero.");
             valor = -1;
-        } else {
-            total = total + valor;
+        } else if (valor > 0) {
+            const descricao = prompt("Descrição da despesa:");
+            if (descricao === null) {
+                return;
+            }
+
+            if (!textoPreenchido(descricao)) {
+                alert("A descrição da despesa não pode ficar vazia.");
+            } else {
+                const despesa = {
+                    descricao: descricao,
+                    valor: valor
+                };
+                despesas.push(despesa);
+            }
         }
     } while (valor !== 0);
 
-    if (total === 0) {
-        alert("Nenhuma despesa foi informada.");
+    if (despesas.length === 0) {
+        alert("Nenhuma despesa foi cadastrada.");
         return;
     }
 
@@ -189,8 +222,12 @@ function executarDivisor() {
         return;
     }
 
+    const total = somarDespesas(despesas);
     const porPessoa = calcularValorPorPessoa(total, pessoas);
+    const detalhamento = listarDespesas(despesas);
+
     alert("DIVISOR DE DESPESAS\n" +
+          "Despesas cadastradas:\n" + detalhamento + "\n" +
           "Total das despesas: R$ " + total + "\n" +
           "Quantidade de pessoas: " + pessoas + "\n" +
           "Valor por pessoa: R$ " + porPessoa);
