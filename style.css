@@ -1,76 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: white;
-    color: black;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #f2f4f8;
+    color: #202b3c;
     margin: 0;
 }
 
 header {
     background-color: darkblue;
     color: white;
-    padding: 25px;
+    padding: 30px 20px;
     text-align: center;
 }
 
 header h1 {
-    color: white;
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background-color: white;
+    border-bottom: 1px solid lightgray;
+}
+
+nav a {
+    padding: 8px 12px;
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid lightblue;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: lightblue;
 }
 
 main {
     width: 90%;
-    max-width: 1000px;
-    margin: 20px auto;
+    max-width: 1100px;
+    margin: 25px auto;
 }
 
 h2, h3 {
     color: darkblue;
+    line-height: 1.3;
 }
 
-section {
-    margin-bottom: 30px;
+h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+h3 {
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.apresentacao {
+    margin-bottom: 25px;
+}
+
+.apresentacao p {
+    margin: 8px 0;
+}
+
+.ferramentas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.ferramenta {
+    min-width: 0;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-top: 4px solid darkblue;
+    border-radius: 8px;
+    overflow-wrap: break-word;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #8895a7;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
 }
 
 button {
+    padding: 12px 16px;
+    margin-top: 20px;
     background-color: darkblue;
     color: white;
     border: 1px solid darkblue;
-    padding: 12px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
     cursor: pointer;
+}
+
+form button {
+    width: 100%;
 }
 
 button:hover {
     background-color: blue;
 }
 
-.cartoes {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+.mensagem {
+    font-weight: bold;
 }
 
-.cartao {
+.resultado p {
+    margin: 8px 0;
+}
+
+.resumo {
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #edf4ff;
+    border: 1px solid lightblue;
+    border-radius: 4px;
+}
+
+.lista-despesas {
+    padding: 0;
+    list-style: none;
+}
+
+.lista-despesas li {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
     gap: 10px;
-    padding: 18px;
-    background-color: lightblue;
-    border: 1px solid darkblue;
-    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: #f2f4f8;
+    border-radius: 4px;
 }
 
-.cartao h3, .cartao p {
-    margin: 0;
+.lista-despesas span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.lista-despesas button {
+    margin-top: 0;
+    padding: 8px 12px;
+    background-color: #9d2020;
+    border-color: #9d2020;
+}
+
+.lista-despesas button:hover {
+    background-color: #761818;
+}
+
+.ajuda {
+    font-size: 14px;
 }
 
 footer {
+    padding: 20px;
+    margin-top: 35px;
     background-color: darkblue;
     color: white;
     text-align: center;
-    padding: 15px;
+}
+
+footer p {
+    margin: 0;
 }
 
 @media (max-width: 767px) {
-    .cartoes {
+    .ferramentas {
         grid-template-columns: 1fr;
+    }
+
+    .ferramenta {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 28px;
     }
 }
